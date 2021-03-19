@@ -2,12 +2,12 @@ Welcome to the BSLegacyUtil wiki!
 
 # Introduction
 Upon opening the application, you are greeted with 4 options. They are as follows:<br>
-* [[1](#1)] Download a version of Beat Saber
-* [[2](#2)] Install to default Steam directory
-* [[3](#3)] Mod current install
-* [[4](#4)] Convert Songs
+* [[1](#1-downloading-beat-saber)] Download a version of Beat Saber
+* [[2](#2-installing-to-your-games-directory)] Install to default Steam directory
+* [[3](#3-modding-your-installed-beat-saber)] Mod current install
+* [[4](#4-converting-the-songs)] Convert Songs
 
-## [#1] Downloading Beat Saber
+## [#1]: Downloading Beat Saber
 Upon selecting this option will be greeted with a list of available versions you can downgrade to
 ![Option 1](https://kortyboi.com/img/upload/BSLegacyUtil_m7J1rufdV2.png)<br>
 We then will ask you to log into your steam account _`We do not log or keep any sensitive information about you or your account`_<br>
