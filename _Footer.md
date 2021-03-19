@@ -1,4 +1,3 @@
----
 If you need any help, don't hesitate in joining and asking in our [Discord Server](https://discord.gg/MrwMx5e)
 
 
