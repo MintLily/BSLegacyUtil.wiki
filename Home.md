@@ -13,7 +13,7 @@ Upon selecting this option will be greeted with a list of available versions you
 We then will ask you to log into your steam account _`We do not log or keep any sensitive information about you or your account`_<br>
 Username is your account name _and **NOT** your display name_<br>
 We do not censor the password, _Please never share your password to anyone._ _`We are not responsible if you share your password to anyone in the form of, screen sharing, screen shots, screen capture, etc.`_<br>
-If your account is protected by Steam Gaurd, the app will ask you before proceeding with the download.<br>
+If your account is protected by Steam Guard, the app will ask you before proceeding with the download.<br>
 ![Option 1.1](https://kortyboi.com/img/upload/BSLegacyUtil_svmxkcc6IV.png)
 
 ## [#2] Installing to your game's Directory
