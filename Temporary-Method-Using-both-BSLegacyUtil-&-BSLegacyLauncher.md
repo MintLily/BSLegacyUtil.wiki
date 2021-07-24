@@ -10,7 +10,5 @@ For this tutorial, I will be using Beat Saber version 1.14.0 for the following e
 ![BeatSaberVersion](https://mintlily.lgbt/img/upload/mstsc_58HZu5s7ju.png)
 - Now you can use the legacy launcher normal and launcher your game in there.
 
-## Support
-If you need further support, [Join our Discord](https://bslegacy.com/discord) and ask there.
 
 Hope this helps at least a little bit, have a great day!
