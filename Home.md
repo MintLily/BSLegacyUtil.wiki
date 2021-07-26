@@ -1,5 +1,10 @@
 Welcome to the BSLegacyUtil wiki!
 
+# Heads Up!!
+You need to install Microsoft's .NET Runtime Library v3.1.x+ before running this app. This is necessary to get the app running properly.<br />
+You can download that exe here: https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-3.1.0-windows-x64-installer
+
+
 # Introduction
 Upon opening the application, you are greeted with 4 options. They are as follows:<br>
 * [[1](#1-downloading-beat-saber)] Download a version of Beat Saber
@@ -9,16 +14,16 @@ Upon opening the application, you are greeted with 4 options. They are as follow
 
 ## [#1]: Downloading Beat Saber
 Upon selecting this option will be greeted with a list of available versions you can downgrade to
-![Option 1](https://kortyboi.com/img/upload/BSLegacyUtil_m7J1rufdV2.png)<br>
+![Option 1](https://mintlily.lgbt/img/upload/BSLegacyUtil_m7J1rufdV2.png)<br>
 We then will ask you to log into your steam account _`We do not log or keep any sensitive information about you or your account`_<br>
 Username is your account name _and **NOT** your display name_<br>
 We do not censor the password, _Please never share your password to anyone._ _`We are not responsible if you share your password to anyone in the form of, screen sharing, screen shots, screen capture, etc.`_<br>
 If your account is protected by Steam Guard, the app will ask you before proceeding with the download.<br>
-![Option 1.1](https://kortyboi.com/img/upload/BSLegacyUtil_svmxkcc6IV.png)
+![Option 1.1](https://mintlily.lgbt/img/upload/BSLegacyUtil_svmxkcc6IV.png)
 
 ## [#2] Installing to your game's Directory
 Upon selecting this option or continuing from selecting your specified version, it will ask you if you'd like to install the game into your default or current Directory of where Beat Saber is installed<br>
-![Option 2](https://kortyboi.com/img/upload/BSLegacyUtil_MZ1RgoVPCe.png)
+![Option 2](https://mintlily.lgbt/img/upload/BSLegacyUtil_MZ1RgoVPCe.png)
 
 ## [#3] Modding your installed Beat Saber
 Upon selecting this option, we will attempt to mod your game<br>
@@ -28,4 +33,4 @@ Game Version 1.11.1 We have extra plugins [here on our website](https://bslegacy
 
 ## [#4] Converting the songs
 If you have songs built for the newer format,  _i.e. version 1.0.0 and above_, Option 4 will *un*convert those songs so that you can play them for the older versions of Beat Saber<br>
-![Option 4](https://kortyboi.com/img/upload/BSLegacyUtil_GKyIrLgDCZ.png)
+![Option 4](https://mintlily.lgbt/img/upload/BSLegacyUtil_GKyIrLgDCZ.png)
