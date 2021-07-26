@@ -11,6 +11,7 @@ Upon opening the application, you are greeted with 4 options. They are as follow
 * [[2](#2-installing-to-your-games-directory)] Install to default Steam directory
 * [[3](#3-modding-your-installed-beat-saber)] Mod current install
 * [[4](#4-converting-the-songs)] Convert Songs
+* [[5](#5-playing-the-game)] Launch Game from App
 
 ## [#1]: Downloading Beat Saber
 Upon selecting this option will be greeted with a list of available versions you can downgrade to
@@ -34,3 +35,14 @@ Game Version 1.11.1 We have extra plugins [here on our website](https://bslegacy
 ## [#4] Converting the songs
 If you have songs built for the newer format,  _i.e. version 1.0.0 and above_, Option 4 will *un*convert those songs so that you can play them for the older versions of Beat Saber<br>
 ![Option 4](https://mintlily.lgbt/img/upload/BSLegacyUtil_GKyIrLgDCZ.png)
+
+## [#5] Launching the Game
+You can launch the game from this Utility **without** the need to moving the game into your Steam Install.<br />
+Simply press option **5**, the utility will ask you three questions:
+* Run in Oculus Mode? (Run without SteamVR in Native Oculus)
+* Run in verbose Mode? (BSIPA Debug Mode)
+* Run with fpfc? (Desktop, non-VR control)
+<br />
+<img alt="Option 5" src="https://mintlily.lgbt/img/upload/BSLegacyUtil_PqPTxk1aNy.png" />
+<br />
+From the picture above, pressing enter after the FPFC question, the game will launch with your desired settings; All without the need of moving the install into your steam directory and it being auto-updated again.
