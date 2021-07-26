@@ -1,7 +1,7 @@
 Welcome to the BSLegacyUtil wiki!
 
 # Heads Up!!
-You need to install Microsoft's .NET Runtime Library v3.1.x+ before running this app. This is necessary to get the app running properly.<br />
+You need to install Microsoft's .NET Runtime Library v3.1.0+ before running this app. This is necessary to get the app running properly.<br />
 You can download that exe here: https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-3.1.0-windows-x64-installer
 
 
