@@ -6,7 +6,7 @@ You can download that exe here: https://dotnet.microsoft.com/download/dotnet/tha
 
 
 # Introduction
-Upon opening the application, you are greeted with 4 options. They are as follows:<br>
+Upon opening the application, you are greeted with 5 options. They are as follows:<br>
 * [[1](#1-downloading-beat-saber)] Download a version of Beat Saber
 * [[2](#2-installing-to-your-games-directory)] Install to default Steam directory
 * [[3](#3-modding-your-installed-beat-saber)] Mod current install
