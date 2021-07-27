@@ -1,3 +1,7 @@
+# Hold Up!!
+You need to install Microsoft's .NET Runtime Library v3.1.0+ before running this app. This is necessary to get the app running properly.<br />
+You can download that exe here: https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-3.1.0-windows-x64-installer
+
 # How-to use this Util along with Riski's BSLegacyLauncher
 
 For this tutorial, I will be using Beat Saber version 1.14.0 for the following example. You can change this to whatever version you are going to use.
