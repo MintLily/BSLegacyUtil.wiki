@@ -8,7 +8,7 @@ You can download that exe here: https://dotnet.microsoft.com/download/dotnet/tha
 # Introduction
 Upon opening the application, you are greeted with 5 options. They are as follows:<br>
 * [[1](#1-downloading-beat-saber)] Download a version of Beat Saber
-* [[2](#2-installing-to-your-games-directory)] Install to default Steam directory
+* [[2](#2-installing-to-your-games-directory)] ~~Install to default Steam directory~~
 * [[3](#3-modding-your-installed-beat-saber)] Mod current install
 * [[4](#4-converting-the-songs)] Convert Songs
 * [[5](#5-playing-the-game)] Launch Game from App
@@ -18,13 +18,13 @@ Upon selecting this option will be greeted with a list of available versions you
 ![Option 1](https://mintlily.lgbt/img/upload/BSLegacyUtil_m7J1rufdV2.png)<br>
 We then will ask you to log into your steam account _`We do not log or keep any sensitive information about you or your account`_<br>
 Username is your account name _and **NOT** your display name_<br>
-We do not censor the password, _Please never share your password to anyone._ _`We are not responsible if you share your password to anyone in the form of, screen sharing, screen shots, screen capture, etc.`_<br>
+We do not censor the password, _Please never share your password with anyone._ _`We are not responsible if you share your password to anyone in the form of, screen sharing, screenshots, screen capture, etc.`_<br>
 If your account is protected by Steam Guard, the app will ask you before proceeding with the download.<br>
 ![Option 1.1](https://mintlily.lgbt/img/upload/BSLegacyUtil_svmxkcc6IV.png)
 
 ## [#2] Installing to your game's Directory
-Upon selecting this option or continuing from selecting your specified version, it will ask you if you'd like to install the game into your default or current Directory of where Beat Saber is installed<br>
-![Option 2](https://mintlily.lgbt/img/upload/BSLegacyUtil_MZ1RgoVPCe.png)
+~~Upon selecting this option or continuing from selecting your specified version, it will ask you if you'd like to install the game into your default or current Directory of where Beat Saber is installed~~<br>
+**This was removed due to steam always auto-updating the game and causing frustrations within the community.**
 
 ## [#3] Modding your installed Beat Saber
 Upon selecting this option, we will attempt to mod your game<br>
