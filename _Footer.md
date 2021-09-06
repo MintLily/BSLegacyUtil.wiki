@@ -2,4 +2,4 @@ If you need any help, don't hesitate in joining and asking in our [Discord Serve
 
 
 
-_Page last revised on 26 July 2021 @ 2056 (8:56pm) EST_
+_Page last revised on 6 September 2021 @ 1349 (1:49pm) EST_
