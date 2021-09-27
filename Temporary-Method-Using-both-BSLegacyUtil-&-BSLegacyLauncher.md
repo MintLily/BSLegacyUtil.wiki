@@ -1,6 +1,6 @@
 # Hold Up!!
-You need to install Microsoft's .NET Runtime Library v3.1.0+ before running this app. This is necessary to get the app running properly.<br />
-You can download that exe here: https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-3.1.0-windows-x64-installer
+You need to install Microsoft's .NET Runtime Library v5.0.10+ before running this app. This is necessary to get the app running properly.<br />
+You can download that exe here: https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-5.0.10-windows-x64-installer
 
 # How-to use this Util along with Riski's BSLegacyLauncher
 
