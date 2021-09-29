@@ -1,5 +1,5 @@
 # Hold Up!!
-You'll need to install the <a href="https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-5.0.10-windows-x64-installer">.NET Core v5.0.10+ Runtime</a> and <a href="https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-3.1.16-windows-x64-installer">.NET Runtime v3.1.16+ Runtime</a> libraries before using this utility.<br />
+You'll need to install the <a href="https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-5.0.10-windows-x64-installer">.NET Core v5.0.10+ Runtime</a> and <a href="https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-3.1.16-windows-x64-installer">.NET Runtime v3.1.16+</a> libraries before using this utility.<br />
 
 # How-to use this Util along with Riski's BSLegacyLauncher
 
