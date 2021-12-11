@@ -1,7 +1,9 @@
 Welcome to the BSLegacyUtil wiki!
 
 # Heads Up!!
-You'll need to install the <a href="http://link.bslegacy.com/dotNET_5-0-10">.NET Core v5.0.10+ Runtime</a> and <a href="http://link.bslegacy.com/dotNET_3-1-21">.NET Core Runtime v3.1.21+</a> libraries before using this utility.<br />
+You'll need to install the following:<br>
+To open the exe: <a href="https://link.bslegacy.com/dotNETDekstop_3-1-21">.NET Core Desktop Runtime v3.1.21+</a><br>
+To make internal functions work: <a href="http://link.bslegacy.com/dotNET_5-0-10">.NET Core v5.0.10+ Runtime</a> and <a href="https://link.bslegacy.com/dotNET_3-1-21">.NET Core v3.1.21+ Runtime</a>
 
 
 # Introduction
