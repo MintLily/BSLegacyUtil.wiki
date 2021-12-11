@@ -1,7 +1,7 @@
 Welcome to the BSLegacyUtil wiki!
 
 # Heads Up!!
-You'll need to install the <a href="https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-5.0.10-windows-x64-installer">.NET Core v5.0.10+ Runtime</a> and <a href="https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-3.1.16-windows-x64-installer">.NET Runtime v3.1.16+</a> libraries before using this utility.<br />
+You'll need to install the <a href="http://link.bslegacy.com/dotNET_5-0-10">.NET Core v5.0.10+ Runtime</a> and <a href="http://link.bslegacy.com/dotNET_3-1-21">.NET Core Runtime v3.1.21+</a> libraries before using this utility.<br />
 
 
 # Introduction
