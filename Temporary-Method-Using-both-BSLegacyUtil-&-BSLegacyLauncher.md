@@ -1,7 +1,7 @@
 # Hold Up!!
 You'll need to install the following:<br>
-To open the exe: <a href="https://link.bslegacy.com/dotNETDekstop_3-1-21">.NET Core Desktop Runtime v3.1.21+</a><br>
-To make internal functions work: <a href="http://link.bslegacy.com/dotNET_5-0-10">.NET Core v5.0.10+ Runtime</a> and <a href="https://link.bslegacy.com/dotNET_3-1-21">.NET Core v3.1.21+ Runtime</a>
+To open the exe: [.NET Core Desktop Runtime v6.0.0+](https://link.bslegacy.com/dotNET_6-0-1)<br>
+To make DepotDownloader work: [.NET Core v5.0.10+ Runtime](https://link.bslegacy.com/dotNET_5-0-10)
 
 # How-to use this Util along with Riski's BSLegacyLauncher
 
