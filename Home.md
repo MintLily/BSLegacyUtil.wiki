@@ -2,7 +2,7 @@ Welcome to the BSLegacyUtil wiki!
 
 # Heads Up!!
 You'll need to install the following:<br>
-To open the exe: [.NET Core Desktop Runtime v6.0.0+](https://link.bslegacy.com/dotNET_6-0-1)<br>
+To open the exe: [.NET Core Desktop Runtime v6.0.3+](https://link.bslegacy.com/dotNET_6-0-3)<br>
 To make DepotDownloader work: [.NET Core v5.0.10+ Runtime](https://link.bslegacy.com/dotNET_5-0-10)
 
 
