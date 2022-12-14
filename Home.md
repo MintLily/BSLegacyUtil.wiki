@@ -1,5 +1,9 @@
 Welcome to the BSLegacyUtil wiki!
 
+<h1 align="center">WIKI OUTDATED</h1>
+<p align="center">As of 14 Dec 2022<br>This will be updated soon™</p>
+<br><br>
+
 # Heads Up!!
 You'll need to install the following:<br>
 To open the exe: [.NET Core Desktop Runtime v6.0.3+](https://link.bslegacy.com/dotNET_6-0-3)<br>
