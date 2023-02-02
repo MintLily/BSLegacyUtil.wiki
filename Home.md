@@ -37,7 +37,7 @@ Game Version 1.11.1 and all other previous versions, we have extra plugins [here
 Launches the game (of the selected game version) properly with Steam(VR).
 
 ## Play Game (Oculus)
-Launches the game (of the selected game version) properly with Steam(VR), but with the `--oculus` launch argument to open the game through Steam(VR) but with full Oculus Dashboard priority.
+Launches the game (of the selected game version) properly with Steam(VR), but with the `--vrmode oculus` launch argument to open the game through Steam(VR) but with full Oculus Dashboard priority.
 
 ## Change Steam UserName
 This will allow you to change your steam username from within the program (instead of manually editing the config file).
