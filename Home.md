@@ -2,7 +2,7 @@ Welcome to the BSLegacyUtil wiki!
 
 # Heads Up!!
 You'll need to install the following:<br>
-To open the program: [.NET (DotNet) Desktop Runtime v7.0.2+](https://link.bslegacy.com/dotnet7)
+To open the program: [.NET (DotNet) Desktop Runtime v7.0.3+](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-7.0.5-windows-x64-installer)
 
 # Introduction
 Upon opening the application, you are greeted with 6 options. They are as follows:<br>
@@ -31,7 +31,7 @@ If your account is protected by Steam Guard, the app will ask you before proceed
 Upon selecting this option, we will attempt to mod your game.<br>
 Game Versions > 0.13.2 we will mod it manually with IPA that comes with the installed package.<br>
 Game Versions ≤ 0.13.2 The provided [ModAssistant](https://github.com/Assistant/ModAssistant) application will open. Here you can select what plugins you would like installed.<br>
-Game Version 1.11.1 and all other previous versions, we have extra plugins [here on our website](https://bslegacy.com/plugins) that aren't provided with ModAssistant.
+~~Game Version 1.11.1 and all other previous versions, we have extra plugins [here on our website](https://bslegacy.com/plugins) that aren't provided with ModAssistant.~~
 
 ## Play Game (Steam)
 Launches the game (of the selected game version) properly with Steam(VR).
